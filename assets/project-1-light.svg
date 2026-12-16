@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="158" viewBox="0 0 410 158" role="img" aria-label="action-recognition project"><title>action-recognition project</title><style>
+text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace}
+.txt{fill:#1f2328}.mut{fill:#656d76}.acc{fill:#1b7c83}.acc2{fill:#8250df}
+.ok{fill:#1a7f37}.warn{fill:#9a6700}.hash{fill:#9a6700}
+.in{animation:fadeUp .6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}70%{opacity:1;transform:scale(1.15)}100%{opacity:1;transform:scale(1)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes draw{from{stroke-dashoffset:var(--len)}to{stroke-dashoffset:0}}
+.caret{animation:blink 1s steps(1) infinite}
+.edge{stroke-dasharray:1136;--len:1136;animation:draw 1.6s ease 0.20s both}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect x="1" y="1" width="408" height="156" rx="12" fill="#ffffff" stroke="#d0d7de"/><rect class="edge" x="1" y="1" width="408" height="156" rx="12" fill="none" stroke="#1b7c83" stroke-width="1.5"/><g class="in" style="animation-delay:0.50s"><path transform="translate(20 22)" d="M0 2a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2z" fill="#1b7c83"/><text x="48" y="35" font-size="15" font-weight="700" class="txt">action-recognition</text><text x="390" y="35" text-anchor="end" font-size="12" class="mut">↗ repo</text></g><text x="20" y="66" font-size="12.5" class="mut in" style="animation-delay:0.70s">Streamlit app that detects 30 actions in a video</text><text x="20" y="86" font-size="12.5" class="mut in" style="animation-delay:0.82s">and cuts it into clips at every change.</text><g class="in" style="animation-delay:1.00s"><rect x="20" y="116" width="58" height="22" rx="11" fill="#f6f8fa" stroke="#d0d7de"/><text x="29" y="131" font-size="11" class="acc">ResNet</text></g><g class="in" style="animation-delay:1.10s"><rect x="86" y="116" width="71" height="22" rx="11" fill="#f6f8fa" stroke="#d0d7de"/><text x="95" y="131" font-size="11" class="acc">CNN-LSTM</text></g><g class="in" style="animation-delay:1.20s"><rect x="164" y="116" width="58" height="22" rx="11" fill="#f6f8fa" stroke="#d0d7de"/><text x="173" y="131" font-size="11" class="acc">OpenCV</text></g><g class="in" style="animation-delay:1.30s"><rect x="230" y="116" width="77" height="22" rx="11" fill="#f6f8fa" stroke="#d0d7de"/><text x="239" y="131" font-size="11" class="acc">Streamlit</text></g></svg>

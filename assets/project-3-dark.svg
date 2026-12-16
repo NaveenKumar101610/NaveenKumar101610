@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="158" viewBox="0 0 410 158" role="img" aria-label="driver-state-detection project"><title>driver-state-detection project</title><style>
+text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace}
+.txt{fill:#e6edf3}.mut{fill:#7d8590}.acc{fill:#39c5cf}.acc2{fill:#d2a8ff}
+.ok{fill:#3fb950}.warn{fill:#e3b341}.hash{fill:#e3b341}
+.in{animation:fadeUp .6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}70%{opacity:1;transform:scale(1.15)}100%{opacity:1;transform:scale(1)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes draw{from{stroke-dashoffset:var(--len)}to{stroke-dashoffset:0}}
+.caret{animation:blink 1s steps(1) infinite}
+.edge{stroke-dasharray:1136;--len:1136;animation:draw 1.6s ease 0.70s both}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect x="1" y="1" width="408" height="156" rx="12" fill="#0f141b" stroke="#30363d"/><rect class="edge" x="1" y="1" width="408" height="156" rx="12" fill="none" stroke="#39c5cf" stroke-width="1.5"/><g class="in" style="animation-delay:1.00s"><path transform="translate(20 22)" d="M0 2a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2z" fill="#39c5cf"/><text x="48" y="35" font-size="15" font-weight="700" class="txt">driver-state-detection</text><text x="390" y="35" text-anchor="end" font-size="12" class="mut">↗ repo</text></g><text x="20" y="66" font-size="12.5" class="mut in" style="animation-delay:1.20s">Spots distracted driving and drowsiness (yawns,</text><text x="20" y="86" font-size="12.5" class="mut in" style="animation-delay:1.32s">closed eyes) from dashboard camera images.</text><g class="in" style="animation-delay:1.50s"><rect x="20" y="116" width="38" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text x="29" y="131" font-size="11" class="acc">CNN</text></g><g class="in" style="animation-delay:1.60s"><rect x="66" y="116" width="77" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text x="75" y="131" font-size="11" class="acc">Landmarks</text></g><g class="in" style="animation-delay:1.70s"><rect x="151" y="116" width="58" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text x="160" y="131" font-size="11" class="acc">OpenCV</text></g><g class="in" style="animation-delay:1.80s"><rect x="217" y="116" width="58" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text x="226" y="131" font-size="11" class="acc">Python</text></g></svg>
